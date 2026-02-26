@@ -1,0 +1,50 @@
+export const products = [
+  {
+    id: '1',
+    name: 'Lumina Arc Table Lamp',
+    price: 189,
+    description: 'A minimalist LED table lamp with a soft warm glow, perfect for modern study desks.',
+    image: 'https://images.unsplash.com/photo-1534073828943-f801091bb18c?q=80&w=1000&auto=format&fit=crop',
+    category: 'Home Decor',
+  },
+  {
+    id: '2',
+    name: 'Elysian Ceramic Vase',
+    price: 120,
+    description: 'Hand-crafted ceramic vase with a matte finish and organic silhouette.',
+    image: 'https://images.unsplash.com/photo-1581781870027-04212e231e96?q=80&w=1000&auto=format&fit=crop',
+    category: 'Accessories',
+  },
+  {
+    id: '3',
+    name: 'Velvet Soft Cushion',
+    price: 45,
+    description: 'Premium velvet cushion available in multiple muted tones for ultimate comfort.',
+    image: 'https://images.unsplash.com/photo-1584100936595-c0654b55a2e2?q=80&w=1000&auto=format&fit=crop',
+    category: 'Furniture',
+  },
+  {
+    id: '4',
+    name: 'Mono Walnut Chair',
+    price: 420,
+    description: 'Sleek walnut wood chair with an ergonomic design and minimalist aesthetic.',
+    image: 'https://images.unsplash.com/photo-1592078615290-033ee584e267?q=80&w=1000&auto=format&fit=crop',
+    category: 'Furniture',
+  },
+  {
+    id: '5',
+    name: 'Obsidian Glass Scented Candle',
+    price: 35,
+    description: 'Luxury soy candle in an obsidian glass jar with notes of sandalwood and cedar.',
+    image: 'https://images.unsplash.com/photo-1603006905003-be475563bc59?q=80&w=1000&auto=format&fit=crop',
+    category: 'Lifestyle',
+  },
+  {
+    id: '6',
+    name: 'Canvas Minimalist Backpack',
+    price: 89,
+    description: 'Durable canvas backpack with a clean design for everyday urban commuting.',
+    image: 'https://images.unsplash.com/photo-1553062407-98eeb64c6a62?q=80&w=1000&auto=format&fit=crop',
+    category: 'Bags',
+  }
+];
